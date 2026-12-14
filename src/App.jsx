@@ -92,7 +92,7 @@ function App() {
             </div>
             <div className="capybara milo">
               <div className="ear left" /><div className="ear right" />
-              <div className="head"><i /><b /></div><div class="body" />
+              <div className="head"><i /><b /></div><div className="body" />
             </div>
             <div className="leaf leaf-one">✦</div><div className="leaf leaf-two">●</div>
           </div>
